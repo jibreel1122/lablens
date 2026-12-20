@@ -42,3 +42,4 @@ playwright-report/
 *.tar.gz
 *.rbxl
 *.rbxlx
+*.tsbuildinfo
