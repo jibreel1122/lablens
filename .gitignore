@@ -1,0 +1,44 @@
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.pfx
+*.p12
+auth-state*.json
+cookies*.json
+# Dependencies, caches, and builds
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.next/
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+# Runtime data, logs, and archives
+/data/
+/artifacts/
+/runs/
+/weights/
+/models/
+/backups/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.dump
+*.zip
+*.tar
+*.tar.gz
+*.rbxl
+*.rbxlx

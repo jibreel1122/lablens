@@ -1,0 +1,12 @@
+node_modules
+.next
+data
+*.traineddata*
+.git
+.gitignore
+.env
+docker-compose.yml
+nginx
+deploy
+Dockerfile
+.dockerignore
